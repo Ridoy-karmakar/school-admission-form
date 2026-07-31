@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Online Admission Form — Renaissance Public High School</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Source+Sans+3:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-banner">
+      <div class="seal">RPHS</div>
+      <h1>Renaissance Public High School</h1>
+      <br />
+      <p class="tag">
+        Adjacent to Dewan Market, Madhya Azampur, Uttara, Dhaka-1230
+      </p>
+    </div>
+
+    <div class="wrap">
+      <div class="form-title">
+        <span class="eyebrow">Admissions</span>
+        <h2>Online Admission Form</h2>
+        <p>
+          Please fill in the information below correctly. Fields marked with
+          <span class="req-star">*</span> are required.
+        </p>
+      </div>
+
+      <form action="#" method="POST">
+        <fieldset>
+          <legend>Student Information</legend>
+          <div class="grid">
+            <div class="field full">
+              <label for="classApplying"
+                >Class seeking admission for <span class="req">*</span></label
+              >
+              <select id="classApplying" name="classApplying" required>
+                <option value="">Select</option>
+                <option>Play</option>
+                <option>Nursery</option>
+                <option>KG</option>
+                <option>Class One</option>
+                <option>Class Two</option>
+                <option>Class Three</option>
+                <option>Class Four</option>
+                <option>Class Five</option>
+                <option>Class Six</option>
+                <option>Class Seven</option>
+                <option>Class Eight</option>
+                <option>Class Nine</option>
+                <option>Class Ten</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="nameBn"
+                >Student's Name (In Bengali) <span class="req">*</span></label
+              >
+              <input type="text" id="nameBn" name="nameBn" required />
+            </div>
+            <div class="field">
+              <label for="nameEn"
+                >Student's Name (In English) <span class="req">*</span></label
+              >
+              <input type="text" id="nameEn" name="nameEn" required />
+            </div>
+            <div class="field">
+              <label for="dob">Date of Birth <span class="req">*</span></label>
+              <input type="date" id="dob" name="dob" required />
+            </div>
+            <div class="field">
+              <label for="gender">Gender</label>
+              <select id="gender" name="gender">
+                <option value="">Select</option>
+                <option>Male</option>
+                <option>Female</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="nationality">Nationality</label>
+              <input
+                type="text"
+                id="nationality"
+                name="nationality"
+                value="Bangladeshi"
+              />
+            </div>
+            <div class="field photo">
+              <label for="photo">Student's Photo (Passport Size)</label>
+              <input type="file" id="photo" name="photo" accept="image/*" />
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Guardian Information</legend>
+          <div class="grid">
+            <div class="field">
+              <label for="fatherNameBn"
+                >Father's Name (In Bengali) <span class="req">*</span></label
+              >
+              <input
+                type="text"
+                id="fatherNameBn"
+                name="fatherNameBn"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="fatherNameEn">Father's Name (In English)</label>
+              <input type="text" id="fatherNameEn" name="fatherNameEn" />
+            </div>
+            <div class="field">
+              <label for="motherNameBn"
+                >Mother's Name (In Bengali) <span class="req">*</span></label
+              >
+              <input
+                type="text"
+                id="motherNameBn"
+                name="motherNameBn"
+                required
+              />
+            </div>
+            <div class="field">
+              <label for="motherNameEn">Mother's Name (In English)</label>
+              <input type="text" id="motherNameEn" name="motherNameEn" />
+            </div>
+            <div class="field">
+              <label for="guardianOccupation">Guardian's Occupation</label>
+              <input
+                type="text"
+                id="guardianOccupation"
+                name="guardianOccupation"
+              />
+            </div>
+            <div class="field">
+              <label for="guardianPhone"
+                >Mobile Number <span class="req">*</span></label
+              >
+              <input
+                type="tel"
+                id="guardianPhone"
+                name="guardianPhone"
+                placeholder="01XXXXXXXXX"
+                required
+              />
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Address</legend>
+          <div class="grid">
+            <div class="field full">
+              <label for="presentAddress"
+                >Present Address <span class="req">*</span></label
+              >
+              <textarea
+                id="presentAddress"
+                name="presentAddress"
+                placeholder="House No., Road No., Village/Area, Thana, Post Office"
+                required
+              ></textarea>
+            </div>
+            <div class="field full">
+              <label for="permanentAddress">Permanent Address</label>
+              <textarea
+                id="permanentAddress"
+                name="permanentAddress"
+                placeholder="Village/Area, Post Office, Thana, District"
+              ></textarea>
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Previous Educational Institution</legend>
+          <div class="grid">
+            <div class="field full">
+              <label for="prevSchool"
+                >Name of the previous school (if any)</label
+              >
+              <input type="text" id="prevSchool" name="prevSchool" />
+            </div>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Declaration</legend>
+          <div class="declaration-box">
+            I hereby pledge that the information provided above is completely
+            true and my child/dependent will abide by all school rules and
+            regulations and uphold the school's reputation.
+          </div>
+          <label class="checkbox-row">
+            <input type="checkbox" required />
+            I have read the above information and terms, and I agree.
+            <span class="req">*</span>
+          </label>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="reset" class="btn btn-ghost">Reset</button>
+          <button type="submit" class="btn btn-primary">Submit Form</button>
+        </div>
+      </form>
+    </div>
+
+    <footer class="site-footer">
+      &copy; Renaissance Public High School &middot; Mobile: 01552-085099,
+      01978-1489239, 01382-892981
+    </footer>
+  </body>
+</html>

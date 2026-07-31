@@ -1,0 +1,315 @@
+:root {
+  --ink: #1b2a41;
+  --ink-soft: #445068;
+  --ink-2: #26374f;
+  --parchment: #f6f1e4;
+  --parchment-2: #efe7d3;
+  --paper-line: #dcd3bb;
+  --brass: #b08d57;
+  --brass-light: #d8bd8b;
+  --oxblood: #7a3030;
+  --white: #fffdf8;
+  --radius: 3px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--parchment);
+  color: var(--ink);
+  font-family: "Source Sans 3", sans-serif;
+  line-height: 1.5;
+}
+
+.req-star {
+  color: var(--oxblood);
+}
+
+.top-banner {
+  background: var(--ink);
+  color: var(--parchment);
+  padding: 26px 20px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.top-banner::after {
+  content: "";
+  position: absolute;
+  right: -90px;
+  top: -90px;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  border: 1px solid rgba(216, 189, 139, 0.18);
+}
+
+.seal {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 10px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle at 32% 28%,
+    var(--brass-light),
+    var(--brass) 55%,
+    #8f6d3c 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: "Fraunces", serif;
+  font-weight: 700;
+  font-size: 11px;
+  color: var(--ink);
+  box-shadow:
+    inset 0 0 0 2px rgba(27, 42, 65, 0.25),
+    0 2px 5px rgba(0, 0, 0, 0.35);
+}
+
+.top-banner h1 {
+  font-family: "Fraunces", serif;
+  font-size: 24px;
+  margin: 0 0 2px;
+  color: var(--white);
+  position: relative;
+}
+
+.top-banner .en {
+  font-family: "Fraunces", serif;
+  font-style: italic;
+  font-size: 14px;
+  color: var(--brass-light);
+  margin: 0 0 6px;
+  position: relative;
+}
+
+.top-banner p.tag {
+  font-size: 12.5px;
+  color: rgba(246, 241, 228, 0.65);
+  margin: 0;
+  position: relative;
+}
+
+.wrap {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 34px 18px 60px;
+}
+
+.form-title {
+  text-align: center;
+  margin-bottom: 26px;
+}
+
+.form-title .eyebrow {
+  display: block;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--brass);
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.form-title h2 {
+  font-family: "Fraunces", serif;
+  font-size: 24px;
+  margin: 0;
+  color: var(--ink);
+}
+
+.form-title p {
+  color: var(--ink-soft);
+  font-size: 13.5px;
+  margin: 6px 0 0;
+}
+
+form {
+  background: var(--white);
+  border: 1px solid var(--paper-line);
+  border-radius: var(--radius);
+  box-shadow:
+    0 1px 2px rgba(27, 42, 65, 0.08),
+    0 4px 14px rgba(27, 42, 65, 0.06);
+  overflow: hidden;
+}
+
+fieldset {
+  border: none;
+  padding: 26px 30px;
+  margin: 0;
+  border-bottom: 1px solid var(--paper-line);
+}
+
+fieldset:last-of-type {
+  border-bottom: none;
+}
+
+legend {
+  font-family: "Fraunces", serif;
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--ink);
+  padding: 0 6px 10px 0;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+legend::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--brass);
+  display: inline-block;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px 20px;
+}
+
+.grid .full {
+  grid-column: 1 / -1;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.field label .req {
+  color: var(--oxblood);
+  margin-left: 2px;
+}
+
+.field input,
+.field select,
+.field textarea {
+  font-family: inherit;
+  font-size: 14px;
+  padding: 10px 12px;
+  border: 1px solid var(--paper-line);
+  border-radius: var(--radius);
+  background: var(--white);
+  color: var(--ink);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: 2px solid var(--brass);
+  outline-offset: 1px;
+  border-color: var(--brass);
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 64px;
+}
+
+.field.photo input {
+  padding: 8px 10px;
+}
+
+.declaration-box {
+  background: var(--parchment-2);
+  border: 1px dashed var(--paper-line);
+  border-radius: var(--radius);
+  padding: 14px 16px;
+  font-size: 12.5px;
+  color: var(--ink-2);
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 13.5px;
+  color: var(--ink);
+}
+
+.checkbox-row input {
+  margin-top: 3px;
+}
+
+.form-actions {
+  padding: 22px 30px 30px;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+  background: var(--parchment-2);
+}
+
+.btn {
+  font-family: inherit;
+  font-weight: 700;
+  font-size: 14px;
+  padding: 11px 26px;
+  border-radius: var(--radius);
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--ink);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--ink-2);
+}
+
+.btn-ghost {
+  background: transparent;
+  border-color: var(--paper-line);
+  color: var(--ink);
+}
+
+.btn-ghost:hover {
+  border-color: var(--ink);
+}
+
+footer.site-footer {
+  text-align: center;
+  padding: 20px;
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+@media (max-width: 640px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  fieldset {
+    padding: 20px;
+  }
+  .form-actions {
+    flex-direction: column-reverse;
+    padding: 20px;
+  }
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
